@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Interiors | Dhaka's Premier Design Firm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        canvas: { dark: '#1a1a1a', gold: '#d4af37', gray: '#f5f5f5', text: '#4a4a4a', accent: '#2c3e50' }
+                    },
+                    fontFamily: { sans: ['"Manrope"', 'sans-serif'], serif: ['"Playfair Display"', 'serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-canvas-text antialiased bg-white">
+
+    <div class="bg-canvas-dark text-white py-2 text-xs border-b border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <div class="flex gap-4">
+                <span><i class="fa-solid fa-phone mr-2 text-canvas-gold"></i>+880 1711-223344</span>
+                <span class="hidden md:inline"><i class="fa-solid fa-envelope mr-2 text-canvas-gold"></i>hello@canvasbd.com</span>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-canvas-gold transition"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-canvas-gold transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-canvas-gold transition"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-md">
+        <div class="max-w-[1400px] mx-auto px-6 h-24 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="text-3xl font-serif font-bold text-canvas-dark">Canvas<span class="text-canvas-gold">.</span></span>
+            </a>
+
+            <ul class="hidden xl:flex items-center gap-8 text-sm font-bold uppercase tracking-wide text-canvas-dark">
+                <li><a href="index.html" class="text-canvas-gold">Home</a></li>
+                <li><a href="about.html" class="hover:text-canvas-gold transition">About</a></li>
+                <li><a href="residential.html" class="hover:text-canvas-gold transition">Residential</a></li>
+                <li><a href="commercial.html" class="hover:text-canvas-gold transition">Commercial</a></li>
+                <li><a href="packages.html" class="hover:text-canvas-gold transition">Packages</a></li>
+                <li><a href="portfolio.html" class="hover:text-canvas-gold transition">Portfolio</a></li>
+                <li><a href="contact.html" class="hover:text-canvas-gold transition">Contact</a></li>
+            </ul>
+
+            <button class="xl:hidden text-2xl text-canvas-dark"><i class="fa-solid fa-bars"></i></button>
+
+            <a href="contact.html" class="hidden md:inline-block bg-canvas-dark text-white px-6 py-3 text-xs font-bold uppercase tracking-widest hover:bg-canvas-gold transition">Get Quote</a>
+        </div>
+    </nav>
+
+    <header class="relative h-[85vh] flex items-center bg-gray-900">
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000" class="absolute inset-0 w-full h-full object-cover opacity-60">
+        
+        <div class="relative z-10 max-w-[1400px] mx-auto px-6 w-full">
+            <span class="text-canvas-gold font-bold uppercase tracking-[0.3em] text-sm animate-fade-in">Dhaka's Finest Interiors</span>
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl text-white font-bold mt-4 mb-8 leading-tight">Crafting Luxury <br> <span class="italic font-light">Living Spaces.</span></h1>
+            <p class="text-gray-200 max-w-xl text-lg mb-10 leading-relaxed">Transforming concrete shells into elegant homes across Gulshan, Banani, and Dhanmondi. We combine Italian aesthetics with Bangladeshi craftsmanship.</p>
+            <div class="flex gap-4">
+                <a href="portfolio.html" class="bg-canvas-gold text-canvas-dark px-8 py-4 text-sm font-bold uppercase tracking-widest hover:bg-white transition">View Projects</a>
+                <a href="contact.html" class="border border-white text-white px-8 py-4 text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-canvas-dark transition">Free Consultation</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-full h-full border-2 border-canvas-gold"></div>
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=800" class="relative z-10 w-full shadow-xl">
+                <div class="absolute bottom-10 -right-10 bg-white p-6 shadow-2xl hidden md:block">
+                    <p class="font-serif text-4xl font-bold text-canvas-dark">12+</p>
+                    <p class="text-xs uppercase tracking-widest text-gray-500 mt-1">Years in Dhaka</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="font-serif text-4xl text-canvas-dark mb-6">Redefining Interiors in Bangladesh</h2>
+                <p class="text-gray-500 leading-loose mb-6">Since 2012, Canvas Interiors has been the trusted partner for discerning homeowners in Dhaka. We don't just decorate; we renovate. From space planning in compact apartments to lavish duplex designs, our team of BUET architects ensures structural integrity and aesthetic perfection.</p>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3 font-medium text-canvas-dark"><i class="fa-solid fa-check text-canvas-gold"></i> Rajuk Compliant Designs</li>
+                    <li class="flex items-center gap-3 font-medium text-canvas-dark"><i class="fa-solid fa-check text-canvas-gold"></i> Imported Materials (Turkey & Italy)</li>
+                    <li class="flex items-center gap-3 font-medium text-canvas-dark"><i class="fa-solid fa-check text-canvas-gold"></i> 5-Year Service Warranty</li>
+                </ul>
+                <a href="about.html" class="text-canvas-gold font-bold uppercase tracking-widest text-sm border-b-2 border-canvas-gold pb-1 hover:text-canvas-dark transition">Read Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-canvas-gray py-24 px-6">
+        <div class="max-w-[1400px] mx-auto text-center mb-16">
+            <span class="text-canvas-gold font-bold uppercase tracking-[0.2em] text-xs">Our Expertise</span>
+            <h2 class="font-serif text-4xl text-canvas-dark mt-2">Comprehensive Design Solutions</h2>
+        </div>
+        <div class="max-w-[1400px] mx-auto grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-10 hover:-translate-y-2 transition duration-500 shadow-sm hover:shadow-xl group">
+                <i class="fa-solid fa-couch text-4xl text-canvas-dark mb-6 group-hover:text-canvas-gold transition"></i>
+                <h3 class="font-serif text-2xl mb-4">Residential Interior</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">Complete home interiors including kitchen cabinets, wall paneling, and false ceilings tailored for Dhaka apartments.</p>
+                <a href="residential.html" class="text-xs font-bold uppercase tracking-widest text-canvas-dark group-hover:text-canvas-gold">Explore <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+            <div class="bg-white p-10 hover:-translate-y-2 transition duration-500 shadow-sm hover:shadow-xl group">
+                <i class="fa-solid fa-briefcase text-4xl text-canvas-dark mb-6 group-hover:text-canvas-gold transition"></i>
+                <h3 class="font-serif text-2xl mb-4">Office & Commercial</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">Modern workspaces, conference rooms, and retail showrooms designed to boost productivity and brand image.</p>
+                <a href="commercial.html" class="text-xs font-bold uppercase tracking-widest text-canvas-dark group-hover:text-canvas-gold">Explore <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+            <div class="bg-white p-10 hover:-translate-y-2 transition duration-500 shadow-sm hover:shadow-xl group">
+                <i class="fa-solid fa-paint-roller text-4xl text-canvas-dark mb-6 group-hover:text-canvas-gold transition"></i>
+                <h3 class="font-serif text-2xl mb-4">Turnkey Renovation</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">We handle everything from civil work, electrical, and plumbing to the final coat of paint. Just move in.</p>
+                <a href="packages.html" class="text-xs font-bold uppercase tracking-widest text-canvas-dark group-hover:text-canvas-gold">Explore <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-canvas-dark text-white overflow-hidden">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <span class="text-canvas-gold font-bold uppercase tracking-[0.2em] text-xs">Featured Work</span>
+                    <h2 class="font-serif text-4xl mt-2">The Gulshan Penthouse</h2>
+                </div>
+                <a href="portfolio.html" class="text-sm font-bold uppercase tracking-widest border-b border-white pb-1 hover:text-canvas-gold hover:border-canvas-gold transition mt-6 md:mt-0">View All Projects</a>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="h-[500px] overflow-hidden group cursor-pointer relative">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                    <div class="absolute bottom-6 left-6">
+                        <p class="text-canvas-gold text-xs font-bold uppercase tracking-widest">Living Room</p>
+                        <h3 class="text-2xl font-serif">Modern Classic Fusion</h3>
+                    </div>
+                </div>
+                <div class="grid grid-rows-2 gap-8">
+                    <div class="h-[234px] overflow-hidden group cursor-pointer relative">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                        <div class="absolute bottom-6 left-6">
+                            <p class="text-canvas-gold text-xs font-bold uppercase tracking-widest">Kitchen</p>
+                            <h3 class="text-xl font-serif">High-Gloss Modular</h3>
+                        </div>
+                    </div>
+                    <div class="h-[234px] overflow-hidden group cursor-pointer relative">
+                        <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                        <div class="absolute bottom-6 left-6">
+                            <p class="text-canvas-gold text-xs font-bold uppercase tracking-widest">Master Bed</p>
+                            <h3 class="text-xl font-serif">Victorian Touch</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 border-b border-gray-100">
+        <div class="max-w-[1400px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            <div>
+                <i class="fa-solid fa-house-chimney text-4xl text-canvas-gold mb-4"></i>
+                <h3 class="text-4xl font-serif font-bold text-canvas-dark mb-1">350+</h3>
+                <p class="text-xs uppercase tracking-widest text-gray-500">Homes Completed</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-users text-4xl text-canvas-gold mb-4"></i>
+                <h3 class="text-4xl font-serif font-bold text-canvas-dark mb-1">45</h3>
+                <p class="text-xs uppercase tracking-widest text-gray-500">Expert Designers</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-trophy text-4xl text-canvas-gold mb-4"></i>
+                <h3 class="text-4xl font-serif font-bold text-canvas-dark mb-1">10</h3>
+                <p class="text-xs uppercase tracking-widest text-gray-500">Design Awards</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-calendar-check text-4xl text-canvas-gold mb-4"></i>
+                <h3 class="text-4xl font-serif font-bold text-canvas-dark mb-1">100%</h3>
+                <p class="text-xs uppercase tracking-widest text-gray-500">On-Time Delivery</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-canvas-gray">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-canvas-gold font-bold uppercase tracking-[0.2em] text-xs">Workflow</span>
+                <h2 class="font-serif text-4xl text-canvas-dark mt-2">From Concept to Reality</h2>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="relative">
+                    <span class="text-6xl font-serif text-gray-200 absolute -top-4 -left-4 z-0">01</span>
+                    <div class="relative z-10">
+                        <h3 class="font-bold text-lg mb-2">Consultation</h3>
+                        <p class="text-sm text-gray-500">We visit your site, take measurements, and discuss your budget and requirements.</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <span class="text-6xl font-serif text-gray-200 absolute -top-4 -left-4 z-0">02</span>
+                    <div class="relative z-10">
+                        <h3 class="font-bold text-lg mb-2">3D Design</h3>
+                        <p class="text-sm text-gray-500">We create photorealistic 3D renders so you can see exactly how your home will look.</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <span class="text-6xl font-serif text-gray-200 absolute -top-4 -left-4 z-0">03</span>
+                    <div class="relative z-10">
+                        <h3 class="font-bold text-lg mb-2">Execution</h3>
+                        <p class="text-sm text-gray-500">Our skilled carpenters, painters, and electricians get to work under strict supervision.</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <span class="text-6xl font-serif text-gray-200 absolute -top-4 -left-4 z-0">04</span>
+                    <div class="relative z-10">
+                        <h3 class="font-bold text-lg mb-2">Handover</h3>
+                        <p class="text-sm text-gray-500">We deep clean the site and hand over the keys to your dream space on the agreed date.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 border-b border-gray-200">
+        <div class="max-w-[1400px] mx-auto text-center">
+            <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-8">Trusted Material Partners</p>
+            <div class="flex flex-wrap justify-center gap-12 md:gap-20 opacity-50 grayscale hover:grayscale-0 transition duration-500">
+                <span class="text-2xl font-bold font-serif">BERGER</span>
+                <span class="text-2xl font-bold font-serif">BSRM</span>
+                <span class="text-2xl font-bold font-serif">HATIL</span>
+                <span class="text-2xl font-bold font-serif">RAK Ceramics</span>
+                <span class="text-2xl font-bold font-serif">OTOBI</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1000px] mx-auto text-center">
+            <i class="fa-solid fa-quote-left text-4xl text-canvas-gold mb-6"></i>
+            <h2 class="font-serif text-3xl md:text-4xl text-canvas-dark mb-8 leading-relaxed">"Canvas Interiors transformed our chaotic flat in Mirpur into a serene sanctuary. Their attention to storage solutions for small spaces is incredible."</h2>
+            <div>
+                <p class="font-bold text-canvas-dark uppercase tracking-widest text-sm">Mr. Ahmed Rahman</p>
+                <p class="text-xs text-gray-500 mt-1">Banker, Standard Chartered</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-canvas-accent text-white relative overflow-hidden">
+        <div class="absolute -right-20 -top-20 w-96 h-96 bg-white/5 rounded-full"></div>
+        
+        <div class="max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-center relative z-10">
+            <div class="mb-8 md:mb-0">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">Ready to Renovate?</h2>
+                <p class="text-gray-300 font-light max-w-lg">Book a free site visit today. We cover all areas in Dhaka Metro including Uttara, Bashundhara, and Purbachal.</p>
+            </div>
+            <a href="contact.html" class="bg-white text-canvas-accent px-8 py-4 text-sm font-bold uppercase tracking-widest hover:bg-canvas-gold hover:text-white transition shadow-lg">Schedule Visit</a>
+        </div>
+    </section>
+
+    <footer class="bg-canvas-dark text-white pt-20 pb-8">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-12 border-b border-white/10 pb-12 mb-8">
+            <div>
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <span class="text-2xl font-serif font-bold">Canvas<span class="text-canvas-gold">.</span></span>
+                </a>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">The leading interior design firm in Bangladesh, dedicated to creating spaces that tell your story.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-canvas-gold transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-canvas-gold transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-canvas-gold transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-bold text-xs uppercase tracking-widest text-canvas-gold mb-6">Services</h4>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="residential.html" class="hover:text-white transition">Residential Design</a></li>
+                    <li><a href="commercial.html" class="hover:text-white transition">Commercial Fit-out</a></li>
+                    <li><a href="residential.html" class="hover:text-white transition">Kitchen & Cabinets</a></li>
+                    <li><a href="packages.html" class="hover:text-white transition">Furniture Layout</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-xs uppercase tracking-widest text-canvas-gold mb-6">Company</h4>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                    <li><a href="portfolio.html" class="hover:text-white transition">Our Portfolio</a></li>
+                    <li><a href="packages.html" class="hover:text-white transition">Pricing Packages</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition">Careers</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-xs uppercase tracking-widest text-canvas-gold mb-6">Contact</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-canvas-gold"></i> House 12, Road 4, Sector 3, Uttara, Dhaka-1230</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-canvas-gold"></i> +880 1711-223344</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-canvas-gold"></i> hello@canvasbd.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-[1400px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 uppercase tracking-widest">
+            <p>&copy; 2026 Canvas Interiors BD.</p>
+            <div class="flex gap-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+                <a href="#" class="hover:text-white">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
